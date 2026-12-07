@@ -271,23 +271,24 @@ Janez P. [X]; St. p. RFA, AF {DONE}
 Leopold K. [X]; Tipična preddvorna undulacija, PeAF {DONE}
 Petek 4.12.2026
 Ponedeljek 7.12.2026
-@osebje: ZR(#e0b02e, NM(#666666 | JI(#2e8b57, NB#e0b02e | MJ(#ffffff
+@osebje: ZR#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
 Ajda Š. [X]; SVT {DONE}
 Simon P. [X]; Izrazito simptomatska PSVT (sprejem zjutraj) {DONE}
+Justina M. [C]; VES
 Torek 8.12.2026
-@osebje: ZR(#e0b02e, NM(#666666 | JI(#2e8b57, NB#e0b02e | MJ(#ffffff
+@osebje: ZR#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
 Drago F. [X]; Atipična AU
 Milena C. [X]; Paroksizmi atrijske undulacije, st.p. EK, st.p. RFA PAF (2024)
 Sreda 9.12.2026
-@osebje: MS(#2e8b57, NM(#666666 | JI(#2e8b57, NB#e0b02e | MJ(#ffffff
+@osebje: MS#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
 Jernej C. [A]; Recidiv tipične ali netipične AU, st.p. 3x RFA (Affera)
 Peter John M. [A]; AU
 Četrtek 10.12.2026
-@osebje: MS(#2e8b57, NM(#666666 | JI(#2e8b57, JŠ(#284d84 | MJ(#ffffff
+@osebje: MS#666666, NM#666666 | JI#666666, JŠ#666666 | MJ#ffffff
 Franc T. [X]; Tipična AU
 Bojan K. [X]; PAF, st. po RFA
 Petek 11.12.2026
-@osebje: MS(#2e8b57, NM(#666666 | JŠ(#284d84, NB#e0b02e | MJ(#ffffff
+@osebje: MS#666666, NM#666666 | JŠ#666666, NB#e0b02e | MJ#ffffff
 Teodora K. [C]; Paroksizmi AF/AU
 Vlasta K. [C]; PSVT
 Zadnje naročilo (4.11.2026): 211925	Kratko vodilo 6F	2 SC	ARROW
