@@ -274,7 +274,7 @@ Ponedeljek 7.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
 Ajda Š. [X]; SVT {DONE}
 Simon P. [X]; Izrazito simptomatska PSVT (sprejem zjutraj) {DONE}
-Justina M. [C]; VES
+Justina M. [C]; VES {DONE}
 Torek 8.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
 Drago F. [X]; Atipična AU {DONE}
