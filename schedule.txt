@@ -286,7 +286,7 @@ Peter John M. [A]; AU {DONE}
 Četrtek 10.12.2026
 @osebje: MS#666666, NM#666666 | JI#666666, JŠ#666666 | MJ#ffffff
 Ignac T. [X]; Tipična AU + PVI + slab atrij {DONE}
-Bojan K. [X]; PAF, st. po RFA
+Bojan K. [X]; PAF, st. po RFA {DONE}
 Petek 11.12.2026
 @osebje: MS#666666, NM#666666 | JŠ#666666, NB#e0b02e | MJ#ffffff
 Teodora K. [C]; Paroksizmi AF/AU
