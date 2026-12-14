@@ -292,24 +292,24 @@ Petek 11.12.2026
 Teodora K. [C]; Paroksizmi AF/AU {DONE}
 Vlasta K. [C]; PSVT {DONE}
 Ponedeljek 14.12.2026
-@osebje: ZR(#e0b02e | JŠ(#284d84 | MJ(#ffffff
-Ime sporočijo naknadno [X]; EFŠ, ablacija
+@osebje: ZR#666666 | JŠ#666666 | MJ#ffffff
+Ime sporočijo naknadno [X]; EFŠ, ablacija {DONE}
 Anže A. [X]; VES
 Alojz S. [X]; Visokosimptomatska PAF, srčno popuščanje (sprejem zjutraj)
 Torek 15.12.2026
-@osebje: ZR(#e0b02e | JI(#2e8b57 | MJ(#ffffff
+@osebje: ZR#666666 | JI#666666 | MJ#ffffff
 Zdravko K. [C]; Obstojna VT, st.p. impl. ICD (ta teden še CTA)
 Justina M. [C]; St.p. RFA ventrikularne ektopije- prekinjen poseg
 Sreda 16.12.2026
-@osebje: ZR(#e0b02e | JI(#2e8b57 | MJ(#ffffff
+@osebje: ZR#666666 | JI#666666 | MJ#ffffff
 Janez O. [A]; Dolgotrajna PeAF (študija EndoMaze)
 Tomaž K. [A]; PeAF (študija EndoMaze)
 Četrtek 17.12.2026
-@osebje: ZR(#e0b02e | JŠ(#284d84, JI(#2e8b57 | TPK#ffffff
+@osebje: ZR#666666 | JŠ#666666, JI#666666 | TPK#ffffff
 Tomaž G. [X]; Simptomatska AF (verjetno perzistentna)
 Bojan T. [X]; Pogosti recidivi AF, zelo simptomatski, st.p. RFA PeAF
 Petek 18.12.2026
-@osebje: ZR(#e0b02e | JI(#2e8b57 | MJ(#ffffff
+@osebje: ZR#666666 | JI#666666 | MJ#ffffff
 Miroslav Š. [C]; Tahikardije, recidiv AF, st.p. RFA
 May Isay K. [C]; AVNRT
 Zadnje naročilo (4.11.2026): 211925	Kratko vodilo 6F	2 SC	ARROW
