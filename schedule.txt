@@ -297,7 +297,7 @@ Anže A. [X]; VES {DONE}
 Alojz S. [X]; Visokosimptomatska PAF, srčno popuščanje (sprejem zjutraj) {DONE}
 Torek 15.12.2026
 @osebje: ZR#666666 | JI#666666 | MJ#ffffff
-Justina M. [C]; St.p. RFA ventrikularne ektopije- prekinjen poseg
+Justina M. [C]; St.p. RFA ventrikularne ektopije- prekinjen poseg {DONE}
 Zdravko K. [C]; Obstojna VT, st.p. impl. ICD (ta teden še CTA)
 Sreda 16.12.2026
 @osebje: ZR#666666 | JI#666666 | MJ#ffffff
