@@ -305,7 +305,7 @@ Janez O. [A]; Dolgotrajna PeAF (študija EndoMaze) {DONE}
 Tomaž K. [A]; PeAF (študija EndoMaze) {DONE}
 Četrtek 17.12.2026
 @osebje: ZR#666666 | JŠ#666666, JI#666666 | TPK#ffffff
-Tomaž G. [X]; Simptomatska AF (verjetno perzistentna)
+Tomaž G. [X]; Simptomatska AF (verjetno perzistentna) {DONE}
 Bojan T. [X]; Pogosti recidivi AF, zelo simptomatski, st.p. RFA PeAF
 Petek 18.12.2026
 @osebje: ZR#666666 | JI#666666 | MJ#ffffff
