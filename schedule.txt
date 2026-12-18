@@ -309,7 +309,7 @@ Tomaž G. [X]; Simptomatska AF (verjetno perzistentna) {DONE}
 Bojan T. [X]; Pogosti recidivi AF, zelo simptomatski, st.p. RFA PeAF {DONE}
 Petek 18.12.2026
 @osebje: ZR#666666 | JI#666666 | MJ#ffffff
-Miroslav Š. [C]; Tahikardije, recidiv AF, st.p. RFA
+Miroslav Š. [A]; Tahikardije, recidiv AF, st.p. RFA
 May Isay K. [C]; AVNRT
 Zadnje naročilo (4.11.2026): 211925	Kratko vodilo 6F	2 SC	ARROW
 Promet LJ-KP: VSE STOJI
