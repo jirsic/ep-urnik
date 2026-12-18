@@ -310,6 +310,6 @@ Bojan T. [X]; Pogosti recidivi AF, zelo simptomatski, st.p. RFA PeAF {DONE}
 Petek 18.12.2026
 @osebje: ZR#666666 | JI#666666 | MJ#ffffff
 Miroslav Š. [A]; Tahikardije, recidiv AF, st.p. RFA {DONE}
-May Isay K. [C]; AVNRT
+May Isay K. [C]; AVNRT {DONE}
 Zadnje naročilo (4.11.2026): 211925	Kratko vodilo 6F	2 SC	ARROW
 Promet LJ-KP: VSE STOJI
