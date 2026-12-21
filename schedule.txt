@@ -311,5 +311,22 @@ Petek 18.12.2026
 @osebje: ZR#666666 | JI#666666 | MJ#ffffff
 Miroslav Š. [A]; Tahikardije, recidiv AF, st.p. RFA {DONE}
 May Isay K. [C]; AVNRT {DONE}
+Ponedeljek 21.12.2026
+@osebje: ZR(#e0b02e, NM(#666666 | JI(#2e8b57 | MJ(#ffffff
+??. ??. [C]; EFŠ, Ablacija
+Sabina H. [C]; Asimptomatska preekscitacija, WPW? (sprejem zjutraj)
+Torek 22.12.2026
+@osebje: ZR(#e0b02e, NM(#666666 | JI(#2e8b57 | MJ(#ffffff
+Marija K. [C]; VES
+Lea G. [C]; VES
+Sreda 23.12.2026
+@osebje: ZR(#e0b02e, NM(#666666 | JI(#2e8b57 | MJ(#ffffff
+Janez V.; AT/AU s tahikardnim odgovorom, sinkopa, st.p. impl. ICD
+Jože G. [C]; AF, st.p. RFA PeAF
+Četrtek 24.12.2026
+@osebje: ZR(#e0b02e, NM(#666666 | JI(#2e8b57, JŠ(#284d84 | TPK#ffffff
+Vida B. [X]; AF, st. po RFA
+Dušan L. [X]; Simptomatska PAF, st. po RFA PSVT (2016)
+Petek 25.12.2026
 Zadnje naročilo (4.11.2026): 211925	Kratko vodilo 6F	2 SC	ARROW
 Promet LJ-KP: VSE STOJI
