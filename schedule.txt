@@ -314,7 +314,7 @@ May Isay K. [C]; AVNRT {DONE}
 Ponedeljek 21.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666 | MJ#ffffff
 ??. ??. [C]; EFŠ, Ablacija
-Sabina H. [C]; Asimptomatska preekscitacija, WPW? (sprejem zjutraj)
+Sabina H. [C]; Asimptomatska preekscitacija, WPW? (sprejem zjutraj) {DONE}
 Torek 22.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666 | MJ#ffffff
 Marija K. [C]; VES
