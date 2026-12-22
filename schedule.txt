@@ -316,7 +316,7 @@ Ponedeljek 21.12.2026
 Sabina H. [C]; Asimptomatska preekscitacija, WPW? (sprejem zjutraj) {DONE}
 Torek 22.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666 | MJ#ffffff
-Marija K. [C]; VES
+Marija K. [C]; VES {DONE}
 Lea G. [C]; VES
 Sreda 23.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666 | MJ#ffffff
