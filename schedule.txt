@@ -319,7 +319,7 @@ Torek 22.12.2026
 Marija K. [C]; VES {DONE}
 Sreda 23.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666 | MJ#ffffff
-Janez V. [A]; AT/AU s tahikardnim odgovorom, sinkopa, st.p. impl. ICD
+Janez V. [A]; AT/AU s tahikardnim odgovorom, sinkopa, st.p. impl. ICD {DONE}
 Marija Z. [A]; Recidiv AF, st.p. RFA (vsakodnevne težave, frekvenca okrog 100/min)
 Četrtek 24.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666, JŠ#666666 | TPK#ffffff
