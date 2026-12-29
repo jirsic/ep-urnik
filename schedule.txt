@@ -332,7 +332,7 @@ Eva Tara R. [C]; PSVT {DONE}
 Tatjana A. [X]; PAF (sprejem zjutraj) - Farapulse {DONE}
 Torek 29.12.2026
 @osebje: NM#666666, MS#666666 | JI#666666, NB#e0b02e | MJ#ffffff
-Janez F. [C]; VES in VT (SB Novo mesto)
+Janez F. [C]; VES in VT (SB Novo mesto) {DONE}
 Vincenc B. [C]; Prekatna ektopija (polimorfna ektopija, 10%VES)
 Sreda 30.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
