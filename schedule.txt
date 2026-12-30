@@ -336,7 +336,6 @@ Janez F. [C]; VES in VT (SB Novo mesto) {DONE}
 Vincenc B. [C]; Prekatna ektopija (polimorfna ektopija, 10%VES) {DONE}
 Sreda 30.12.2026
 @osebje: ZR#666666, NM#666666 | JI#666666, NB#e0b02e | MJ#ffffff
-Mojca T. [C]; Prekatna ektopija, st.p.ablaciji ektopije iz lateralnega ter septalnega dela RVOT - akutno uspešna (oktober 2024)
 Irma P. [C]; drugi recidiv AVNRT (sprejem zjutraj)
 Četrtek 31.12.2026
 @osebje: MS#666666, NM#666666 | JI#666666 | TPK#ffffff
