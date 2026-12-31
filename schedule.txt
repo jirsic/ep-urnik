@@ -339,7 +339,7 @@ Sreda 30.12.2026
 Irma P. [C]; drugi recidiv AVNRT (sprejem zjutraj) {DONE}
 Četrtek 31.12.2026
 @osebje: MS#666666, NM#666666 | JI#666666 | TPK#ffffff
-Božidar O. [X]; Neobstojne VT, st.p. impl. PM (EFŠ)
+Božidar O. [X]; Neobstojne VT, st.p. impl. PM (EFŠ) {DONE}
 Jelka Š. F. [X]; PAF
 Petek 1.1.2027
 Zadnje naročilo (4.11.2026): 211925	Kratko vodilo 6F	2 SC	ARROW
